@@ -1,49 +1,55 @@
 # APIWatch — Development Progress
 
 ## Current Phase
-Phase 1 — Project Initialization
+Phase 1 completed. Phase 2 pending.
 
 ## Completed Tasks
-- MVP requirements defined.
-- Technology stack selected.
-- System architecture designed.
-- Database schema proposed.
+- MVP requirements and architecture defined.
 - Development environment verified.
-- PostgreSQL authentication restored.
-- Project directory created.
-- Local Git repository initialized.
-- Documentation files created.
-- Technical specification prepared.
+- Git and GitHub repository initialized.
+- Project documentation created.
+- Spring Boot backend initialized.
+- PostgreSQL database and dedicated user created.
+- Secure database configuration implemented.
+- React and Vite frontend initialized.
+- Recharts installed.
+- Vite development proxy configured.
+- Frontend-backend connectivity verified.
 
 ## Development Environment
 - Windows 11
 - Java 21
+- Spring Boot 4.2.1 (selected version)
 - Maven 3.9.16
 - Node.js 24.14.0
-- npm 11.9.0
 - PostgreSQL 17.11
-- Git 2.54.0
 - VS Code and Antigravity
 
-## Testing
-- Java and compiler: Passed
-- Maven: Passed
-- Node.js and npm: Passed
-- Git: Passed
-- PostgreSQL connectivity: Passed (user confirmed)
-- Application testing: Not started
+## Application Configuration
+- Backend: localhost:8080
+- Frontend: localhost:5173
+- Database: apiwatch_db
+- Database user: apiwatch_user
+- Java package: com.apiwatch.backend
+- Database password: DB_PASSWORD environment variable
 
-## Pending Tasks
-- Complete initial documentation.
-- Initialize GitHub remote repository.
-- Initialize Spring Boot backend.
-- Initialize React frontend.
-- Configure application database.
-- Verify initial application setup.
+## Testing
+- Backend startup: Passed
+- Actuator health check: Passed
+- React startup: Passed
+- Vite proxy: Passed
+- React API integration: Passed
+- Backend failure handling: Passed
+- Backend recovery: Passed
 
 ## Known Issues
 - No active blockers reported.
+- Production configuration pending.
 
 ## Next Step
-Complete initial project documentation and
-create the first Git commit.
+Phase 2 — Backend Foundation.
+Finalize database constraints and implement
+the Endpoint entity.
+
+## Antigravity Usage
+None.

@@ -25,3 +25,14 @@
 
 ## Application Test Results
 Not started.
+## Phase 1 — Integration Testing
+
+| Test | Result |
+|---|---|
+| Spring Boot startup | Passed |
+| Actuator health | Passed |
+| React startup | Passed |
+| Vite proxy connectivity | Passed |
+| React API request | Passed |
+| Backend failure handling | Passed |
+| Backend recovery | Passed |
